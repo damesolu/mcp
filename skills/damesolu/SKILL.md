@@ -74,6 +74,7 @@ Flujos de valor, en orden de frecuencia:
 | `draft_response(claim_code, operator_notes?)` | draft | Borrador con el tono de la empresa; nunca envía |
 | `send_response(claim_code, body, confirm_final)` | write | Respuesta FINAL por correo; requiere confirmación humana |
 | `set_claim_status(claim_code, status, confirm)` | write | Cambia estado; notifica en resuelto/cerrado |
+| `download_qr_code` | read | QR del enlace público como imagen PNG (recepción, volantes, redes) |
 | `validate_company_signup` / `register_company` | pública | Alta conversacional; `register_company` devuelve en `api_key` tu clave de asistente |
 
 Endpoints REST públicos (para el alta sin MCP): `POST /api/v1/tenants/slug-suggestions` y `POST /api/v1/tenants/register` en `https://be.damesolu.com`.

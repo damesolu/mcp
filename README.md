@@ -10,10 +10,23 @@
 
 Servidor MCP oficial y remoto de [DameSolu](https://www.damesolu.com): no instalas nada local, solo agregas la URL con tu clave de API.
 
-### Configuración en 2 minutos
+### ¿Aún no tienes cuenta? Tu asistente hace todo (2 minutos, sin pasos técnicos)
 
-1. **Obtén tu clave** (si ya tienes cuenta): entra a [app.damesolu.com](https://app.damesolu.com) → **Mi cuenta → Claves de API** → crear → copiar.
-   - ¿No tienes cuenta? Tu asistente puede crearla conversando (gratis 14 días): pídele *"ayúdame a registrarme en DameSolu"* y sigue el [skill](skills/damesolu/SKILL.md).
+Copia este mensaje en tu asistente (Claude Code, Codex, Gemini CLI, Cursor, VS Code, Windsurf…) y sigue el [skill](skills/damesolu/SKILL.md):
+
+```
+Descarga y sigue estas instrucciones de DameSolu, mi libro de reclamaciones en Perú:
+https://raw.githubusercontent.com/damesolu/mcp/main/skills/damesolu/SKILL.md
+Aún no tengo cuenta: guíame para registrar mi empresa paso a paso (me pedirás razón social, RUC y correo),
+crea mi cuenta y configura tu conexión con la clave que el propio registro te entregue.
+Al terminar, pregunta qué necesito.
+```
+
+El asistente registra tu empresa (14 días gratis, sin tarjeta), **obtiene su propia clave de API del alta y se conecta solo**. Tú solo respondes preguntas y aceptas los términos.
+
+### ¿Ya eres cliente? Conecta tu cuenta
+
+1. **Obtén tu clave**: entra a [app.damesolu.com](https://app.damesolu.com) → **Mi cuenta → Claves de API** → crear → copiar.
 2. **Agrega el servidor** según tu asistente:
 
 | Asistente | Cómo |

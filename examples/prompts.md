@@ -4,8 +4,8 @@ Con la clave configurada (ver README), estos prompts cubren el día a día. Todo
 
 ## Registro (sin cuenta previa)
 
-- "Ayúdame a registrarme en DameSolu para mi bodega. Mi RUC es 20123456789 y mi correo es dueno@mibodega.pe"
-- "Quiero un libro de reclamaciones para Consultora Vega SAC. ¿Qué enlace público me sugieres?"
+- "Ayúdame a registrarme en DameSolu para mi empresa, Inversiones Andina SAC. Mi RUC es 20601234567 y mi correo es gerencia@inversionesandina.pe"
+- "Quiero un libro de reclamaciones para Consultora Vega SAC. ¿Qué enlace público me sugieres? ¿Y me generas el código QR para recepción?"
 
 ## Chequeo diario de SLA
 
